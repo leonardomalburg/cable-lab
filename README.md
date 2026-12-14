@@ -4,6 +4,16 @@ Cable Lab is a small interactive tool for exploring how the shape of a conductor
 
 The project started from a practical question: **can a simple geometry editor make the link between a conductor's route and its electrical response easier to explore?** This first version looks at one solid copper wire in air above an ideal ground plane. It is a modelling and simulation demonstrator, not a validated cable-design tool.
 
+## App preview
+
+The route editor shows straight sections and rounded bends alongside the conductor and simulation settings.
+
+![Cable Lab route editor with an isometric cable view and parameter controls](screenshots/App01.png)
+
+The results view shows the simulated S21 response, circuit export controls, model notes and the engineering assistant.
+
+![Cable Lab frequency response plot with SPICE export controls, model notes and engineering assistant](screenshots/App02.png)
+
 ## An example: does the route matter?
 
 The script `portfolio_analysis.py` compares a straight wire, one 90° bend and a U-shaped return with two bends. Each route has the same nominal centreline length. All use the same experimental PEEC model, a 1 mm conductor radius, a 10 mm centre height, a 20 mm bend radius where applicable, and 50 Ω ports. The straight parts are meshed and bends are represented by chords, so the discretized lengths differ slightly from the nominal arc lengths.
